@@ -1,0 +1,3 @@
+Project involving a fictional Library called "Veritas", located inside a college campus whose business model involves lending books.
+The project was done alongside proper documentation utilizing software engineering concepts such as UML cases, a fictional interview with the business' owner.
+The system uses VBS as it's main language as well as the .NET framework for windows forms, powered by a database using phpmyadmin.
